@@ -1,0 +1,10 @@
+{
+  "id": "special-char-inserter",
+  "name": "Special Character Inserter",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Insert special characters (Greek, Math, Science symbols) with Ctrl+. shortcut",
+  "author": "Your Name",
+  "authorUrl": "https://yourwebsite.com",
+  "isDesktopOnly": false
+}

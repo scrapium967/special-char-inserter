@@ -1,0 +1,21 @@
+# Node modules
+node_modules/
+
+# Build output
+main.js
+main.js.map
+
+# npm
+package-lock.json
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
